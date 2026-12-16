@@ -23,7 +23,7 @@ Status: Draft
 - 杜詩定位：如何從杜甫的一句詩，或者只有零星、不相連的幾個字開始，有效地找到杜甫之全詩之所在位置？（<a href="https://github.com/wingmingchan64/Dufu-Analysis/blob/main/docs/terminology/搜索、定位.md">搜索、定位</a>、<a href="https://github.com/wingmingchan64/Dufu-Analysis/tree/main/docs/views/默認版本定位">默認版本定位</a>）
 - 生成杜著述：如何在不儲存有固定格式、固定內容的個別杜著述文本之前提下，以程式生成、顯示某杜著述的原書原貌
 	- <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E8%A9%A9%E9%8F%A1%E9%8A%93/views/0097.html">《杜詩鏡詮》之《自京赴奉先縣詠懷五百字》 HTML</a>
-- 生成不同杜著述的不同版本的頁碼索引：如何只提供一個默認版本的詩碼，就可以提取此詩在不同杜著述的不同版本中所在的頁碼（近似黃永武的《杜詩叢刊》索引，但包括版本資料）？
+- 生成不同杜著述的不同版本的頁碼索引：如何只提供一個默認版本的詩碼，就可以提取此詩在不同杜著述的不同版本中所在的頁碼（近似黃永武的《杜甫詩集四十種索引》，但額外包括版本資料）？
 	- <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86/%E7%89%88%E6%9C%AC%E7%9B%AE%E9%8C%84.json">《杜工部集》之版本目錄.json</a>
 - 眾多杜著述的同時顯示：如何於某杜詩下，以程式幷列數個、乃至數十個杜著述（如仇兆鰲的《杜詩詳註》、浦起龍《讀杜心解》、楊倫《杜詩鏡銓》、蕭滌非主編《杜甫全集校注》、謝思煒《杜甫集校注》）之注釋、評論、校記（近似葉嘉瑩的集說模式）？
 	- 樣本（以**程式生成**的資料樹）：
