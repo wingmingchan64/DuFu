@@ -18,6 +18,8 @@ Status: Draft
 讀了一輩子的杜詩，同時作爲一個電腦科學工程師，我一直在嘗試回答以下幾類問題：
 
 - 杜詩正文：如何擁有一部杜甫全集數碼文本，其中不含任何錯字、拆字（如「𡿒」拆成「山」「孽」）、簡體字（如「云」「雲」不分，「后」「後」相混，「干」「乾」顚倒，「幺」「麼」合一）？（<a href="https://github.com/wingmingchan64/DuFu/tree/master/默認版本">默認版本</a>）
+- 如何生成兩個不同的王洙《杜工部集》文檔，一個包含異體字，另一個不包含異體字？
+	- <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/tools/php/bin/%E6%9D%9C%E5%B7%A5%E9%83%A8%E9%9B%86/%E5%8D%B7%E6%96%87%E6%AA%94%E7%A2%BC%E2%86%92%E8%91%97%E8%BF%B0%E5%85%A7%E5%AE%B9.php">卷文檔碼→著述內容.php</a>
 - 杜詩定位：如何從杜甫的一句詩，或者只有零星、不相連的幾個字開始，有效地找到杜甫之全詩之所在位置？（<a href="https://github.com/wingmingchan64/Dufu-Analysis/blob/main/docs/terminology/搜索、定位.md">搜索、定位</a>、<a href="https://github.com/wingmingchan64/Dufu-Analysis/tree/main/docs/views/默認版本定位">默認版本定位</a>）
 - 生成杜著述：如何在不儲存有固定格式、固定內容的個別杜著述文本之前提下，以程式生成、顯示某杜著述的原書原貌
 	- <a href="https://github.com/wingmingchan64/CanonicalTextTrees/blob/main/corpus/dufu/%E6%9D%9C%E8%A9%A9%E9%8F%A1%E9%8A%93/views/0097.html">《杜詩鏡詮》之《自京赴奉先縣詠懷五百字》 HTML</a>
